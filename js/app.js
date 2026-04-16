@@ -171,7 +171,7 @@
       ],
       bio:
         "I'm currently working as a RevOps, where I manage revenue operations along with key HR responsibilities and Revenue responsibilities. My role also involves handling the team and ensuring that day-to-day operations run smoothly.\n\nI enjoy taking ownership of my work and balancing multiple responsibilities effectively. I take pride in my management skills, my ability to stay organized, and to delivering quality work.",
-      photoUrl: null,
+      photoUrl: "assets/ritu-png.jpeg",
     },
   ];
 
